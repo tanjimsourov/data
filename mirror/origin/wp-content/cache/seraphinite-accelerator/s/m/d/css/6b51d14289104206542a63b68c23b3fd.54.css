@@ -1,0 +1,1 @@
+.is-dark-theme :root :where(.wp-block-image figcaption){color:rgba(255,255,255,.65)}

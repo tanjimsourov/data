@@ -1,0 +1,1 @@
+rs-module[data-lzl-layout=fullwidth]{width:var(--seraph-accel-client-width);left:calc(( 100% - var(--seraph-accel-client-width) ) / 2)}rs-module[data-lzl-layout=fullscreen]{width:var(--seraph-accel-client-width);left:calc(( 100% - var(--seraph-accel-client-width) ) / 2);height:calc(var(--seraph-accel-dvh) - var(--lzl-rs-offs-y))!important}
